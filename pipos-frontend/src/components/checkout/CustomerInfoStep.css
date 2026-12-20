@@ -1,0 +1,98 @@
+.customer-step {
+  background: white;
+  border-radius: 16px;
+  padding: 28px;
+  max-width: 480px;
+  margin: 0 auto;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+}
+
+.customer-step h2 {
+  font-size: 20px;
+  color: var(--text-dark);
+  text-align: center;
+  margin-bottom: 4px;
+}
+
+.customer-intro {
+  text-align: center;
+  color: #888;
+  font-size: 13px;
+  margin-bottom: 20px;
+}
+
+.customer-form {
+  display: flex;
+  flex-direction: column;
+}
+
+.customer-form label {
+  font-size: 13px;
+  font-weight: 600;
+  color: #444;
+  margin-bottom: 6px;
+}
+
+.customer-form input {
+  padding: 10px 14px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  margin-bottom: 16px;
+  font-size: 14px;
+  width: 100%;
+}
+
+.customer-form input:focus {
+  outline: none;
+  border-color: var(--pink-primary);
+}
+
+.customer-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+
+.customer-actions {
+  display: flex;
+  gap: 12px;
+  margin-top: 4px;
+}
+
+.customer-actions .btn-secondary,
+.customer-actions .btn-continue {
+  flex: 1;
+  padding: 12px;
+  border-radius: 20px;
+  font-weight: 600;
+  font-size: 14px;
+  transition: background 0.2s ease, transform 0.15s ease;
+}
+
+.btn-secondary {
+  background: #f0f0f0;
+  color: #444;
+}
+
+.btn-secondary:hover {
+  background: #e5e5e5;
+}
+
+.btn-continue {
+  background: var(--pink-primary);
+  color: white;
+}
+
+.btn-continue:hover {
+  background: var(--pink-light);
+}
+
+.customer-actions button:active {
+  transform: scale(0.97);
+}
+
+@media (max-width: 480px) {
+  .customer-row {
+    grid-template-columns: 1fr;
+  }
+}

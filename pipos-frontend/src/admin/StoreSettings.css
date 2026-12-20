@@ -1,0 +1,56 @@
+.store-settings-page h1 {
+  font-family: Georgia, serif;
+  color: var(--text-dark);
+  margin-bottom: 8px;
+}
+
+.store-intro {
+  color: #777;
+  font-size: 14px;
+  max-width: 540px;
+  margin-bottom: 24px;
+}
+
+.store-form {
+  background: white;
+  border-radius: 12px;
+  padding: 28px;
+  max-width: 460px;
+  display: flex;
+  flex-direction: column;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+}
+
+.store-form label {
+  font-size: 13px;
+  font-weight: 600;
+  color: #444;
+  margin-bottom: 6px;
+}
+
+.store-form input {
+  padding: 10px 14px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  margin-bottom: 18px;
+  font-size: 14px;
+  width: 100%;
+}
+
+.store-form input:focus {
+  outline: none;
+  border-color: var(--pink-primary);
+}
+
+.store-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+
+.store-hint {
+  font-size: 12px;
+  color: #999;
+  margin-top: -10px;
+  margin-bottom: 18px;
+}

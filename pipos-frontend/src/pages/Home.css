@@ -1,0 +1,214 @@
+.home {
+  padding-top: 24px;
+}
+
+.promos {
+  display: grid;
+  grid-template-columns: 1.4fr 1fr;
+  gap: 20px;
+  margin-bottom: 32px;
+}
+
+.section-title {
+  font-family: Georgia, serif;
+  font-size: 28px;
+  color: var(--maroon);
+  margin-bottom: 20px;
+}
+
+.combos {
+  margin-bottom: 40px;
+}
+
+/* Esta sección es más ancha que el resto del sitio a propósito: para
+   que entren 5 tarjetas por fila sin achicarlas, necesita más espacio
+   horizontal que el .container general (1200px). */
+.products-grid-section.container {
+  max-width: 1500px;
+  margin-bottom: 48px;
+}
+
+/* Siempre exactamente 2 combos visibles por vista, en cualquier pantalla
+   (nunca se asoma un tercero) */
+.combos-track .carousel-item {
+  flex: 0 0 calc(50% - 12px);
+}
+
+/* Con 1 o 2 combos no hace falta deslizar: se ven completos sin scroll */
+.combos-track:has(.carousel-item:nth-child(-n + 2):last-child) {
+  justify-content: center;
+}
+
+.promo-banner {
+  background: linear-gradient(135deg, var(--pink-light), var(--pink-primary));
+  color: white;
+  border-radius: 16px;
+  min-height: 220px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 26px;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  box-shadow: 0 8px 24px rgba(245, 24, 126, 0.18);
+  cursor: pointer;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.promo-banner:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 30px rgba(245, 24, 126, 0.25);
+}
+
+.products-grid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 22px;
+}
+
+.highlight {
+  display: grid;
+  grid-template-columns: 1fr 1.2fr 1fr;
+  gap: 16px;
+  align-items: stretch;
+  margin-bottom: 48px;
+}
+
+.highlight img {
+  width: 100%;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  border-radius: 8px;
+  background: #f0f0f0;
+}
+
+.highlight-text {
+  background: #f2f2f2;
+  border-radius: 8px;
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  text-align: center;
+}
+
+.small-title {
+  font-size: 15px;
+  color: #555;
+  margin-bottom: 8px;
+}
+
+.highlight-text h2 {
+  color: var(--pink-primary);
+  margin-bottom: 12px;
+  font-size: 26px;
+}
+
+.highlight-text p {
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+.testimonials {
+  text-align: center;
+  margin-bottom: 60px;
+}
+
+.testimonials h2 {
+  font-size: 28px;
+}
+
+.testimonial-card p {
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+.centered {
+  text-align: center;
+}
+
+.subtitle {
+  color: #777;
+  margin-bottom: 24px;
+}
+
+.testimonial-list {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+.testimonial-card {
+  display: flex;
+  gap: 16px;
+  background: var(--white);
+  border: 1px solid #f3e3ea;
+  border-radius: 12px;
+  padding: 20px;
+  text-align: left;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+}
+
+.avatar {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background: #333;
+  flex-shrink: 0;
+}
+
+.testimonial-card strong {
+  color: var(--pink-primary);
+}
+
+.time {
+  font-size: 12px;
+  color: #999;
+  margin-bottom: 8px;
+}
+
+.stars {
+  color: #f5a623;
+  margin-top: 8px;
+}
+
+/* Laptops pequeñas: la sección de productos forzaba 1500px de ancho
+   (para que entren 5 columnas de buen tamaño) incluso cuando la pantalla
+   apenas tiene 1280-1440px — quedaba pegada de borde a borde y se sentía
+   enorme comparada con el resto de secciones (que usan 1200px). */
+@media (max-width: 1440px) {
+  .products-grid-section.container {
+    max-width: 1240px;
+  }
+  .section-title {
+    font-size: 24px;
+  }
+  .promo-banner {
+    min-height: 180px;
+    font-size: 22px;
+  }
+  .highlight-text h2 {
+    font-size: 22px;
+  }
+}
+
+@media (max-width: 992px) {
+  .products-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+  .highlight {
+    grid-template-columns: 1fr;
+  }
+  .testimonial-list {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  .promos {
+    grid-template-columns: 1fr;
+  }
+  .products-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}

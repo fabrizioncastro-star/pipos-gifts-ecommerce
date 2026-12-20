@@ -1,0 +1,57 @@
+.policy-page {
+  padding: 44px 0 70px;
+  max-width: 760px;
+}
+
+.policy-page h1 {
+  font-family: Georgia, serif;
+  font-size: 30px;
+  color: var(--text-dark);
+  margin-bottom: 28px;
+}
+
+.policy-section {
+  margin-bottom: 26px;
+}
+
+.policy-section h2 {
+  font-size: 19px;
+  color: var(--maroon);
+  margin-bottom: 10px;
+}
+
+.policy-section p {
+  color: #555;
+  font-size: 16.5px;
+  line-height: 1.75;
+  margin-bottom: 10px;
+}
+
+.policy-contact-cta {
+  background: #fdf6f9;
+  border: 1px solid #f6e3ec;
+  border-radius: 12px;
+  padding: 16px 20px;
+  color: #666;
+  font-size: 15.5px;
+  margin: 30px 0;
+}
+
+.policy-back {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--pink-primary);
+  font-weight: 600;
+  font-size: 16px;
+}
+
+.policy-back:hover {
+  text-decoration: underline;
+}
+
+@media (max-width: 600px) {
+  .policy-page h1 {
+    font-size: 25px;
+  }
+}

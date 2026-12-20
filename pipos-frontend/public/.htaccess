@@ -1,0 +1,51 @@
+# Pipo's Flowers & Gifts — configuración para Hostinger (Apache)
+
+# --- Rutas de la SPA: cualquier URL que no sea un archivo real
+# --- se sirve con index.html (React Router se encarga del resto).
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  RewriteBase /
+
+  # /sitemap.xml se genera al vuelo desde la base de datos (incluye los
+  # productos activos reales). Tiene que vivir en la raíz — así lo exige
+  # el protocolo de sitemaps para poder listar páginas de todo el sitio.
+  RewriteRule ^sitemap\.xml$ /api/sitemap.php [L]
+
+  RewriteRule ^index\.html$ - [L]
+  RewriteCond %{REQUEST_FILENAME} !-f
+  RewriteCond %{REQUEST_FILENAME} !-d
+  # La futura carpeta /api (PHP) no debe redirigirse a la SPA
+  RewriteCond %{REQUEST_URI} !^/api/
+  RewriteRule . /index.html [L]
+</IfModule>
+
+# --- Cabeceras de seguridad
+<IfModule mod_headers.c>
+  Header set X-Content-Type-Options "nosniff"
+  Header set X-Frame-Options "SAMEORIGIN"
+  Header set Referrer-Policy "strict-origin-when-cross-origin"
+  Header set Permissions-Policy "camera=(), microphone=(), geolocation=()"
+  # HSTS: obliga al navegador a usar siempre HTTPS en este dominio.
+  # Los navegadores solo lo aplican cuando la página llega por HTTPS,
+  # así que es seguro enviarlo siempre.
+  Header always set Strict-Transport-Security "max-age=31536000; includeSubDomains"
+</IfModule>
+
+# --- Bloquear archivos que nunca deben servirse
+<FilesMatch "\.(?i:sql|md|log|bak|old|ini|env|json~|sh)$">
+  Require all denied
+</FilesMatch>
+<FilesMatch "^(?i:\.env|\.gitignore|composer\.(json|lock)|package(-lock)?\.json)$">
+  Require all denied
+</FilesMatch>
+
+# --- Caché de archivos estáticos (Vite genera nombres con hash,
+# --- así que es seguro cachearlos por mucho tiempo)
+<IfModule mod_expires.c>
+  ExpiresActive On
+  ExpiresByType image/jpeg "access plus 6 months"
+  ExpiresByType image/png "access plus 6 months"
+  ExpiresByType image/webp "access plus 6 months"
+  ExpiresByType text/css "access plus 1 month"
+  ExpiresByType application/javascript "access plus 1 month"
+</IfModule>

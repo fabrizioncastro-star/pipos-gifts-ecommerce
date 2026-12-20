@@ -1,0 +1,10 @@
+node_modules/
+dist/
+.env
+.env.*
+!.env.example
+*.local
+*.log
+config.local.php
+uploads/
+tmp/*.json

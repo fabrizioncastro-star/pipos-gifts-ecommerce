@@ -1,0 +1,188 @@
+.category-modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.4);
+  z-index: 150;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  animation: fade-in 0.2s ease;
+  padding: 20px;
+}
+
+.category-modal-card {
+  background: white;
+  border-radius: 16px;
+  padding: 28px 32px;
+  max-width: 600px;
+  width: 100%;
+  max-height: 88vh;
+  overflow-y: auto;
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.25);
+  animation: confirm-pop 0.25s ease;
+}
+
+.category-modal-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 18px;
+}
+
+.category-modal-header h3 {
+  font-family: Georgia, serif;
+  color: var(--maroon);
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.category-modal-edit-name-btn {
+  background: none;
+  color: #bbb;
+  font-size: 14px;
+  padding: 4px;
+  transition: color 0.2s ease;
+}
+
+.category-modal-edit-name-btn:hover {
+  color: var(--pink-primary);
+}
+
+.category-modal-rename-form {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex: 1;
+}
+
+.category-modal-rename-form input {
+  flex: 1;
+  padding: 8px 12px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-size: 14px;
+}
+
+.category-modal-rename-form input:focus {
+  outline: none;
+  border-color: var(--pink-primary);
+}
+
+.category-modal-rename-form button {
+  padding: 8px 14px;
+  border-radius: 16px;
+  font-weight: 600;
+  font-size: 13px;
+  white-space: nowrap;
+}
+
+.category-modal-divider {
+  border-top: 1px dashed #ddd;
+  margin: 20px 0;
+}
+
+.category-modal-empty {
+  color: #999;
+  font-size: 13px;
+  margin-bottom: 16px;
+}
+
+.category-modal-close {
+  background: none;
+  color: #999;
+  font-size: 16px;
+}
+
+.category-modal-close:hover {
+  color: var(--pink-primary);
+}
+
+.category-modal-card label {
+  font-size: 13px;
+  font-weight: 600;
+  color: #444;
+  margin-bottom: 6px;
+  display: block;
+}
+
+.category-modal-card input[type='text'] {
+  width: 100%;
+  padding: 10px 14px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  margin-bottom: 18px;
+  font-size: 14px;
+}
+
+.category-modal-card input[type='text']:focus {
+  outline: none;
+  border-color: var(--pink-primary);
+}
+
+.category-modal-label {
+  font-size: 13px;
+  color: #777;
+  margin-bottom: 10px;
+}
+
+.category-modal-new-product-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  width: 100%;
+  background: var(--pink-soft);
+  color: var(--maroon);
+  font-weight: 600;
+  font-size: 14px;
+  padding: 14px;
+  border-radius: 10px;
+  margin-bottom: 20px;
+  transition: background 0.2s ease, transform 0.15s ease;
+}
+
+.category-modal-new-product-btn:hover {
+  background: #ffd6e7;
+}
+
+.category-modal-new-product-btn:active {
+  transform: scale(0.98);
+}
+
+.category-modal-actions {
+  display: flex;
+  gap: 12px;
+}
+
+.category-modal-actions button {
+  flex: 1;
+  padding: 12px;
+  border-radius: 20px;
+  font-weight: 600;
+  font-size: 14px;
+  transition: background 0.2s ease, transform 0.15s ease;
+}
+
+.category-modal-actions button:active {
+  transform: scale(0.97);
+}
+
+.btn-secondary {
+  background: #f0f0f0;
+  color: #444;
+}
+
+.btn-secondary:hover {
+  background: #e5e5e5;
+}
+
+@keyframes fade-in {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes confirm-pop {
+  from { opacity: 0; transform: scale(0.94); }
+  to { opacity: 1; transform: scale(1); }
+}

@@ -1,0 +1,29 @@
+.not-found {
+  text-align: center;
+  padding: 80px 20px 100px;
+}
+
+.not-found h1 {
+  font-size: 1.8rem;
+  margin-bottom: 12px;
+}
+
+.not-found p {
+  color: #666;
+  margin-bottom: 24px;
+}
+
+.not-found-cta {
+  display: inline-block;
+  padding: 10px 22px;
+  border: 1.5px solid #f5187e;
+  border-radius: 999px;
+  color: #f5187e;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.not-found-cta:hover {
+  background: #f5187e;
+  color: #fff;
+}

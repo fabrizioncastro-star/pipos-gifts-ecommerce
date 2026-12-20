@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/png" href="/images/logo.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#f5187e" />
+
+    <!-- A propósito NO hay <title> ni meta[description]/meta[robots]/
+         link[canonical]/og:*/twitter:* estáticos aquí: react-helmet-async
+         NO reemplaza estas etiquetas in-place, las INSERTA como nodos
+         nuevos dejando el original intacto (comprobado en vivo: dos
+         <title> conviviendo en el DOM tras hidratar). Si se pusiera algo
+         estático quedaría duplicado para siempre en cada página, con
+         contenido distinto (bug real que existía antes de este fix y que
+         hacía que buscadores pudieran leer datos equivocados). El
+         componente Seo.jsx ya genera todo esto en CADA página real. -->
+    <link rel="preconnect" href="https://www.google.com" />
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>

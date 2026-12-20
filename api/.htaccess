@@ -1,0 +1,7 @@
+# Protección del API
+Options -Indexes
+
+# Nadie puede leer el archivo de credenciales directamente
+<FilesMatch "^config\.php$">
+  Require all denied
+</FilesMatch>

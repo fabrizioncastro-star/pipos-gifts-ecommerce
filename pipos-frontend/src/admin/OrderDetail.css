@@ -1,0 +1,247 @@
+.back-link {
+  display: inline-block;
+  margin-bottom: 16px;
+  color: var(--pink-primary);
+  font-weight: 600;
+  font-size: 14px;
+}
+
+/* Badges (duplicados de OrderList.css: esta página puede cargarse
+   directo por URL sin pasar por la lista) */
+.order-detail-page .status-badge {
+  padding: 4px 12px;
+  border-radius: 12px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.order-detail-page .status-badge.pending {
+  background: #fff3cd;
+  color: #946c00;
+}
+
+.order-detail-page .status-badge.shipped {
+  background: #d4f4dd;
+  color: #1e7e34;
+}
+
+.order-detail-page .status-badge.paid {
+  background: #d4f4dd;
+  color: #1e7e34;
+}
+
+.order-detail-page .status-badge.verify {
+  background: #ffe3ec;
+  color: #b3125e;
+}
+
+.order-item-extras {
+  list-style: none;
+  font-size: 12px;
+  color: #888;
+  margin: 4px 0 0;
+  padding: 0;
+}
+
+.order-item-dedication {
+  color: var(--maroon);
+  font-style: italic;
+}
+
+.order-detail-card {
+  background: white;
+  border-radius: 12px;
+  padding: 28px;
+  max-width: 600px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+}
+
+.order-detail-header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-bottom: 20px;
+}
+
+.order-detail-header h1 {
+  margin-right: auto;
+}
+
+.verify-payment-box {
+  background: #fdf8e8;
+  border: 1px solid #f3e5b8;
+  border-radius: 12px;
+  padding: 18px;
+  margin-bottom: 24px;
+}
+
+.verify-payment-box p {
+  color: #6d5410;
+  font-size: 14px;
+  line-height: 1.6;
+  margin-bottom: 14px;
+}
+
+.verify-payment-box .inline-icon {
+  color: #b3893a;
+  margin-right: 4px;
+}
+
+.verify-payment-actions {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.btn-confirm-payment {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: #2ecc71;
+  color: white;
+  font-weight: 700;
+  font-size: 14px;
+  padding: 11px 20px;
+  border-radius: 20px;
+  transition: background 0.2s ease, transform 0.15s ease;
+}
+
+.btn-confirm-payment:hover {
+  background: #29b765;
+}
+
+.btn-confirm-payment:active {
+  transform: scale(0.97);
+}
+
+.btn-reject-payment {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: white;
+  color: #e02020;
+  border: 2px solid #e02020;
+  font-weight: 700;
+  font-size: 14px;
+  padding: 9px 20px;
+  border-radius: 20px;
+  transition: background 0.2s ease, transform 0.15s ease;
+}
+
+.btn-reject-payment:hover {
+  background: #fde2e2;
+}
+
+.btn-reject-payment:active {
+  transform: scale(0.97);
+}
+
+.btn-whatsapp-cliente {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: #25d366;
+  color: white;
+  font-weight: 700;
+  font-size: 13px;
+  padding: 9px 16px;
+  border-radius: 18px;
+  margin-top: 10px;
+  transition: background 0.2s ease, transform 0.15s ease;
+}
+
+.btn-whatsapp-cliente:hover {
+  background: #1fb457;
+}
+
+.btn-whatsapp-cliente:active {
+  transform: scale(0.97);
+}
+
+.btn-whatsapp-cliente svg {
+  font-size: 16px;
+}
+
+.order-detail-header h1 {
+  font-family: Georgia, serif;
+  color: var(--text-dark);
+}
+
+.status-badge {
+  padding: 4px 12px;
+  border-radius: 12px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.status-badge.pending {
+  background: #fff3cd;
+  color: #946c00;
+}
+
+.status-badge.shipped {
+  background: #d4f4dd;
+  color: #1e7e34;
+}
+
+.order-section {
+  margin-bottom: 22px;
+}
+
+.order-section h3 {
+  font-size: 13px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  color: var(--pink-primary);
+  margin-bottom: 10px;
+}
+
+.order-detail-info {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-size: 14px;
+  color: #444;
+}
+
+.order-detail-info p {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.inline-icon {
+  color: var(--pink-primary);
+  flex-shrink: 0;
+}
+
+.order-detail-totals {
+  border-top: 1px solid #f0f0f0;
+  padding-top: 16px;
+  margin-bottom: 16px;
+}
+
+.order-detail-row {
+  display: flex;
+  justify-content: space-between;
+  font-size: 14px;
+  color: #555;
+  margin-bottom: 6px;
+}
+
+.order-detail-total {
+  display: flex;
+  justify-content: space-between;
+  font-weight: 700;
+  font-size: 16px;
+  margin-top: 8px;
+}
+
+.order-detail-card .btn-primary {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  width: 100%;
+}

@@ -1,0 +1,60 @@
+.shipping-settings-page h1 {
+  font-family: Georgia, serif;
+  color: var(--text-dark);
+  margin-bottom: 8px;
+}
+
+.shipping-intro {
+  color: #777;
+  font-size: 14px;
+  max-width: 520px;
+  margin-bottom: 24px;
+}
+
+.shipping-form {
+  background: white;
+  border-radius: 12px;
+  padding: 28px;
+  max-width: 420px;
+  display: flex;
+  flex-direction: column;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+}
+
+.shipping-form label {
+  font-size: 13px;
+  font-weight: 600;
+  color: #444;
+  margin-bottom: 6px;
+}
+
+.shipping-form input {
+  padding: 10px 14px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  margin-bottom: 18px;
+  font-size: 14px;
+}
+
+.shipping-form input:focus {
+  outline: none;
+  border-color: var(--pink-primary);
+}
+
+.shipping-preview {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background: var(--pink-soft);
+  color: var(--maroon);
+  border-radius: 8px;
+  padding: 12px 14px;
+  margin-bottom: 20px;
+  font-size: 13px;
+}
+
+.shipping-preview code {
+  background: rgba(255, 255, 255, 0.6);
+  padding: 2px 6px;
+  border-radius: 4px;
+}

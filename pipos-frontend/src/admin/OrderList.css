@@ -1,0 +1,55 @@
+.order-list-page h1 {
+  font-family: Georgia, serif;
+  color: var(--text-dark);
+  margin-bottom: 4px;
+}
+
+.order-list-note {
+  color: #888;
+  font-size: 13px;
+  margin-bottom: 20px;
+}
+
+.empty-row {
+  text-align: center;
+  color: #999;
+  padding: 24px;
+}
+
+.status-badge {
+  padding: 4px 12px;
+  border-radius: 12px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.status-badge.pending {
+  background: #fff3cd;
+  color: #946c00;
+}
+
+.status-badge.shipped {
+  background: #d4f4dd;
+  color: #1e7e34;
+}
+
+.status-badge.paid {
+  background: #d4f4dd;
+  color: #1e7e34;
+}
+
+.status-badge.verify {
+  background: #ffe3ec;
+  color: #b3125e;
+}
+
+.view-link {
+  color: var(--pink-primary);
+  font-weight: 600;
+  font-size: 13px;
+  transition: color 0.2s ease;
+}
+
+.view-link:hover {
+  color: var(--pink-light);
+}

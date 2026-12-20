@@ -1,0 +1,166 @@
+.admin-layout {
+  display: flex;
+  height: 100vh;
+  background: #f7f7f9;
+}
+
+.admin-sidebar {
+  width: 220px;
+  height: 100vh;
+  position: sticky;
+  top: 0;
+  background: var(--maroon);
+  color: white;
+  display: flex;
+  flex-direction: column;
+  padding: 24px 0;
+  flex-shrink: 0;
+  overflow-y: auto;
+}
+
+.admin-logo {
+  font-family: Georgia, serif;
+  font-size: 20px;
+  text-align: center;
+  margin-bottom: 32px;
+  padding: 0 16px;
+}
+
+.admin-sidebar nav {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  flex: 1;
+}
+
+.admin-sidebar nav a {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 14px 24px;
+  color: rgba(255, 255, 255, 0.85);
+  font-weight: 500;
+  transition: background 0.2s ease, color 0.2s ease;
+}
+
+.admin-sidebar nav a:hover {
+  background: rgba(255, 255, 255, 0.08);
+  color: white;
+}
+
+.admin-sidebar nav a.active {
+  background: var(--pink-primary);
+  color: white;
+}
+
+.admin-logout {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  background: none;
+  color: rgba(255, 255, 255, 0.85);
+  padding: 14px 24px;
+  margin-top: auto;
+  transition: color 0.2s ease;
+}
+
+.admin-logout:hover {
+  color: white;
+}
+
+.admin-content {
+  flex: 1;
+  height: 100vh;
+  padding: 40px 48px;
+  overflow-y: auto;
+  overflow-x: auto;
+}
+
+/* Centra el contenido de cada página admin con un ancho máximo, para
+   que no quede pegado al sidebar dejando un vacío grande a la derecha
+   en pantallas anchas (patrón usado por Shopify/Stripe/Vercel admin). */
+.admin-content > div {
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+/* Tabla base compartida por Productos, Pedidos y el detalle de pedido —
+   antes solo vivía en ProductList.css, así que cualquier otra página que
+   usara .admin-table (Pedidos, detalle de pedido) se veía sin estilo. */
+.admin-table {
+  width: 100%;
+  background: white;
+  border-radius: 12px;
+  border-collapse: collapse;
+  overflow: hidden;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+}
+
+.admin-table th {
+  text-align: left;
+  background: #f7f7f9;
+  padding: 14px 16px;
+  font-size: 13px;
+  color: #888;
+  text-transform: uppercase;
+}
+
+.admin-table td {
+  padding: 12px 16px;
+  border-top: 1px solid #f0f0f0;
+  font-size: 14px;
+}
+
+/* ---------- Responsive: sidebar pasa a barra superior ---------- */
+@media (max-width: 768px) {
+  .admin-layout {
+    flex-direction: column;
+    height: 100vh;
+  }
+  .admin-sidebar {
+    width: 100%;
+    height: auto;
+    position: static;
+    flex-direction: row;
+    align-items: center;
+    flex-wrap: wrap;
+    padding: 12px 16px;
+    gap: 8px;
+  }
+  .admin-content {
+    height: auto;
+    flex: 1;
+  }
+  .admin-logo {
+    margin-bottom: 0;
+    margin-right: auto;
+    font-size: 18px;
+  }
+  .admin-sidebar nav {
+    flex-direction: row;
+    flex: unset;
+    gap: 4px;
+  }
+  .admin-sidebar nav a {
+    padding: 8px 12px;
+    border-radius: 8px;
+    font-size: 13px;
+  }
+  .admin-logout {
+    margin-top: 0;
+    padding: 8px 12px;
+  }
+  .admin-content {
+    padding: 20px 16px;
+  }
+}
+
+@media (max-width: 520px) {
+  .admin-sidebar nav a span,
+  .admin-table th:nth-child(1) {
+    font-size: 12px;
+  }
+  .admin-content {
+    padding: 16px 10px;
+  }
+}

@@ -1,0 +1,21 @@
+.location-map {
+  width: 100%;
+  border-radius: 12px;
+  border: 1px solid #eee;
+  overflow: hidden;
+  z-index: 0; /* debajo del desplegable de sugerencias */
+}
+
+/* Contenedor del pin: sin fondo ni borde propios de Leaflet */
+.location-map-pin {
+  background: none;
+  border: none;
+}
+
+.location-map .leaflet-container {
+  font-family: inherit;
+}
+
+.location-map .leaflet-control-attribution {
+  font-size: 10px;
+}

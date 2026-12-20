@@ -1,0 +1,243 @@
+.order-confirmation {
+  padding: 40px 0 70px;
+  display: flex;
+  justify-content: center;
+}
+
+.confirmation-card {
+  background: white;
+  border-radius: 18px;
+  box-shadow: 0 6px 30px rgba(0, 0, 0, 0.08);
+  padding: 42px 44px;
+  max-width: 640px;
+  width: 100%;
+  text-align: center;
+}
+
+.confirmation-card.processing {
+  padding: 70px 44px;
+}
+
+.confirmation-card .spinner {
+  font-size: 44px;
+  color: var(--pink-primary);
+  animation: conf-spin 1s linear infinite;
+  margin-bottom: 18px;
+}
+
+@keyframes conf-spin {
+  to { transform: rotate(360deg); }
+}
+
+.confirmation-check {
+  font-size: 62px;
+  color: #2ecc71;
+  margin-bottom: 16px;
+}
+
+.confirmation-card h1 {
+  font-family: Georgia, serif;
+  font-size: 30px;
+  color: var(--text-dark);
+  margin-bottom: 10px;
+}
+
+.confirmation-subtitle {
+  color: #666;
+  font-size: 17px;
+  margin-bottom: 22px;
+}
+
+.confirmation-error {
+  color: #666;
+  font-size: 17px;
+  margin-bottom: 22px;
+}
+
+.confirmation-meta {
+  display: flex;
+  justify-content: center;
+  gap: 18px;
+  flex-wrap: wrap;
+  margin-bottom: 28px;
+}
+
+.order-number {
+  background: var(--pink-soft);
+  color: var(--maroon);
+  font-weight: 800;
+  font-size: 17px;
+  padding: 8px 18px;
+  border-radius: 20px;
+}
+
+.order-date {
+  color: #888;
+  font-size: 15px;
+  align-self: center;
+}
+
+.confirmation-card h2 {
+  font-size: 18px;
+  color: var(--maroon);
+  margin-bottom: 12px;
+  text-align: left;
+}
+
+.confirmation-summary,
+.confirmation-delivery,
+.confirmation-next,
+.confirmation-contact {
+  border-top: 1px solid #f0e6eb;
+  padding-top: 22px;
+  margin-top: 22px;
+  text-align: left;
+}
+
+.confirmation-item {
+  padding: 8px 0;
+  border-bottom: 1px dashed #eee;
+}
+
+.confirmation-item-main {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--text-dark);
+}
+
+.confirmation-item-details {
+  list-style: none;
+  margin-top: 4px;
+  color: #777;
+  font-size: 14px;
+  padding-left: 10px;
+}
+
+.confirmation-totals {
+  margin-top: 14px;
+}
+
+.confirmation-totals .row {
+  display: flex;
+  justify-content: space-between;
+  padding: 5px 0;
+  font-size: 15.5px;
+  color: #555;
+}
+
+.confirmation-totals .row.total {
+  font-size: 19px;
+  font-weight: 600;
+  color: var(--text-dark);
+  border-top: 1px solid #eee;
+  margin-top: 8px;
+  padding-top: 12px;
+}
+
+.confirmation-delivery p {
+  font-size: 16px;
+  color: #555;
+}
+
+.order-confirmation .inline-icon {
+  color: var(--pink-primary);
+  margin-right: 6px;
+  vertical-align: -2px;
+}
+
+.confirmation-next ol {
+  padding-left: 22px;
+  color: #555;
+  font-size: 15.5px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.confirmation-save-note {
+  margin-top: 14px;
+  font-size: 14px;
+  color: #999;
+}
+
+.confirmation-contact p {
+  color: #555;
+  font-size: 15.5px;
+  margin-bottom: 12px;
+}
+
+.confirmation-contact-links {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.confirmation-contact-links a {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: #f7f7f9;
+  color: var(--text-dark);
+  font-weight: 600;
+  font-size: 14.5px;
+  padding: 10px 16px;
+  border-radius: 22px;
+  transition: background 0.2s ease;
+}
+
+.confirmation-contact-links a:hover {
+  background: var(--pink-soft);
+}
+
+.confirmation-contact-links a svg {
+  color: var(--pink-primary);
+}
+
+.confirmation-actions {
+  display: flex;
+  gap: 14px;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin-top: 30px;
+}
+
+.btn-track {
+  background: var(--pink-primary);
+  color: white;
+  font-weight: 700;
+  font-size: 16px;
+  padding: 14px 30px;
+  border-radius: 26px;
+  transition: background 0.25s ease, transform 0.15s ease;
+}
+
+.btn-track:hover {
+  background: var(--pink-light);
+}
+
+.btn-back-store {
+  background: white;
+  color: var(--pink-primary);
+  border: 2px solid var(--pink-primary);
+  font-weight: 600;
+  font-size: 16px;
+  padding: 12px 30px;
+  border-radius: 26px;
+  transition: background 0.25s ease;
+}
+
+.btn-back-store:hover {
+  background: var(--pink-soft);
+}
+
+@media (max-width: 600px) {
+  .confirmation-card {
+    padding: 30px 22px;
+  }
+  .confirmation-card h1 {
+    font-size: 25px;
+  }
+}

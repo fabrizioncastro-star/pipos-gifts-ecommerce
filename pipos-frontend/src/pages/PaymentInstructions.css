@@ -1,0 +1,201 @@
+.payment-instructions {
+  padding: 40px 0 70px;
+  display: flex;
+  justify-content: center;
+}
+
+.instructions-card {
+  background: white;
+  border-radius: 18px;
+  box-shadow: 0 6px 30px rgba(0, 0, 0, 0.08);
+  padding: 42px 44px;
+  max-width: 620px;
+  width: 100%;
+  text-align: center;
+}
+
+.instructions-icon {
+  font-size: 56px;
+  color: #e8a33d;
+  margin-bottom: 16px;
+}
+
+.instructions-card h1 {
+  font-family: Georgia, serif;
+  font-size: 29px;
+  color: var(--text-dark);
+  margin-bottom: 10px;
+}
+
+.instructions-subtitle {
+  color: #666;
+  font-size: 17px;
+  margin-bottom: 20px;
+}
+
+.instructions-meta {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 24px;
+}
+
+.instructions-meta .order-number {
+  background: var(--pink-soft);
+  color: var(--maroon);
+  font-weight: 800;
+  font-size: 17px;
+  padding: 8px 18px;
+  border-radius: 20px;
+}
+
+.instructions-amount {
+  background: #fdf6f9;
+  border: 1px solid #f6e3ec;
+  border-radius: 14px;
+  padding: 18px;
+  margin-bottom: 26px;
+}
+
+.instructions-amount p {
+  font-size: 14px;
+  color: #888;
+  margin-bottom: 4px;
+}
+
+.instructions-amount strong {
+  font-size: 32px;
+  font-weight: 600;
+  color: var(--pink-primary);
+}
+
+.method-fee-note {
+  font-size: 12.5px;
+  font-weight: 700;
+  color: #8a6d1a;
+  margin-top: 6px;
+}
+
+.instructions-card h2 {
+  font-size: 18px;
+  color: var(--maroon);
+  margin-bottom: 14px;
+  text-align: left;
+}
+
+.instructions-methods,
+.instructions-steps {
+  border-top: 1px solid #f0e6eb;
+  padding-top: 22px;
+  margin-bottom: 24px;
+  text-align: left;
+}
+
+.instructions-method {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+  background: #f7f7f9;
+  border-radius: 12px;
+  padding: 14px 16px;
+  margin-bottom: 10px;
+}
+
+.method-icon {
+  color: var(--pink-primary);
+  font-size: 20px;
+  margin-top: 2px;
+  flex-shrink: 0;
+}
+
+.method-name {
+  font-weight: 700;
+  font-size: 16px;
+  color: var(--text-dark);
+}
+
+.method-details {
+  color: #666;
+  font-size: 15px;
+  line-height: 1.6;
+  white-space: pre-line;
+  margin-top: 2px;
+}
+
+.instructions-steps ol {
+  padding-left: 22px;
+  color: #555;
+  font-size: 15.5px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.instructions-whatsapp {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  background: #25d366;
+  color: white;
+  font-weight: 700;
+  font-size: 16px;
+  padding: 15px 30px;
+  border-radius: 26px;
+  margin-bottom: 20px;
+  transition: background 0.25s ease, transform 0.15s ease;
+}
+
+.instructions-whatsapp:hover {
+  background: #1fb457;
+}
+
+.instructions-whatsapp:active {
+  transform: scale(0.97);
+}
+
+.instructions-whatsapp svg {
+  font-size: 20px;
+}
+
+.instructions-email-note {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  text-align: left;
+  background: #fff8e6;
+  border: 1px solid #f3e5b8;
+  border-radius: 10px;
+  padding: 12px 14px;
+  font-size: 13.5px;
+  color: #8a6d1a;
+  line-height: 1.5;
+  margin-bottom: 16px;
+}
+
+.instructions-email-note .inline-icon {
+  flex-shrink: 0;
+  margin-top: 2px;
+  font-size: 15px;
+}
+
+.instructions-track-note {
+  font-size: 14px;
+  color: #999;
+  margin-bottom: 24px;
+}
+
+.instructions-actions {
+  display: flex;
+  gap: 14px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+@media (max-width: 600px) {
+  .instructions-card {
+    padding: 30px 22px;
+  }
+  .instructions-card h1 {
+    font-size: 24px;
+  }
+}
